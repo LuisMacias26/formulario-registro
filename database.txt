@@ -1,0 +1,10 @@
+create database registro_usuario;
+use registro_usuario;
+
+create table Usuarios (
+id int auto_increment primary key,
+nombre varchar(100) not null,
+correo varchar (100) not null unique,
+contrasena varchar (255) not null,
+fecha_registro datetime default current_timestamp
+);
